@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Requiroso Aaron R.</title>
+    <link rel="stylesheet" href="design.css">
+</head>
+<body>
+    <div class="container">
+        <h1>JavaScript Testing ragud</h1>
+        <p>pislita daw</p>
+
+        <button onclick="checkAge()">If Statement</button>
+        <button onclick="checkNumber()">If...Else Statement</button>
+        <button onclick="checkScore()">Nested If Statement</button>
+    </div>
+
+    <script>
+       
+        function checkAge() {
+            let age = prompt("Enter your age:");
+            age = Number(age);
+
+            if (age >= 18) {
+                alert("You are an adult.");
+            } else {
+                alert("You are not yet an adult.");
+            }
+        }
+
+        
+        function checkNumber() {
+            let number = prompt("Enter a number:");
+            number = Number(number);
+
+            if (number % 2 === 0) {
+                alert("The number is even.");
+            } else {
+                alert("The number is odd.");
+            }
+        }
+
+       
+        function checkScore() {
+            let score = prompt("Enter your score:");
+            score = Number(score);
+
+            if (score >= 90) {
+                alert("Excellent");
+            } else if (score >= 80) {
+                alert("Good");
+            } else if (score >= 70) {
+                alert("Fair");
+            } else {
+                alert("Failed");
+            }
+        }
+    </script>
+</body>
+</html>
